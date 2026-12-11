@@ -4,12 +4,13 @@ import HomeCliente from "../pages/clientes/HomeCliente";
 import Confirmacion from "../pages/clientes/Confirmacion";
 import LoginAdmin from "../pages/admin/LoginAdmin";
 import DashboardAdmin from "../pages/admin/DashboardAdmin";
+import MesasAdmin from "../pages/admin/MesasAdmin";
 import NotFound from "../pages/NotFound";
 import ErrorPage from "../pages/ErrorPage";
 import { disponibilidadLoader, reservaLoader } from "../services/loaders/clienteLoaders";
-import { adminGuardLoader, adminReservasLoader, loginLoader } from "../services/loaders/adminLoaders";
+import { adminGuardLoader, adminReservasLoader, adminMesasLoader, loginLoader } from "../services/loaders/adminLoaders";
 import { crearReservaAction } from "../services/actions/clienteActions";
-import { loginAction, adminAction } from "../services/actions/adminActions";
+import { loginAction, adminAction, adminMesasAction } from "../services/actions/adminActions";
 
 const router = createBrowserRouter([
   {
@@ -27,7 +28,10 @@ const router = createBrowserRouter([
     element: <Layout variant="admin" />,
     loader: adminGuardLoader,
     errorElement: <ErrorPage />,
-    children: [{ index: true, element: <DashboardAdmin />, loader: adminReservasLoader, action: adminAction }],
+    children: [
+      { index: true, element: <DashboardAdmin />, loader: adminReservasLoader, action: adminAction },
+      { path: "mesas", element: <MesasAdmin />, loader: adminMesasLoader, action: adminMesasAction },
+    ],
   },
   { path: "*", element: <NotFound /> },
 ]);

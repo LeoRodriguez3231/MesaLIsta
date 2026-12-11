@@ -42,6 +42,7 @@ cd frontend && npm test          # Jest + Testing Library
 - **Loaders:** `disponibilidadLoader`, `reservaLoader`, `adminReservasLoader` (cargan datos antes de pintar la página).
 - **Actions:** `crearReservaAction`, `loginAction`, `adminAction` (envían formularios con `<Form>` y `useSubmit`).
 - **useCallback / useMemo / React.memo:** calendario, disponibilidad, formulario, panel de administrador, contexto de autenticación.
+- **CRUD del administrador (visible en `/admin`):** pestaña *Reservas* (crear manual, ver en tabla, editar, cancelar con confirmación) y pestaña *Mesas* (crear, ver, editar, eliminar). Cada operación es un *action* de React Router y un endpoint protegido del backend.
 - **Contexto de autenticación** (`AuthProvider` + `useAuth`), servicios HTTP, hook `useWeather` (API externa Open-Meteo) y `useTiempoReal` (SSE).
 - **Backend:** controladores, rutas, middleware, servicios, utilidades y regla anti-duplicados validada también en el servidor.
 - **Despliegue:** Vercel (frontend) + Render (backend). Ver `docs/DESPLIEGUE.md`.

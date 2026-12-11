@@ -18,6 +18,11 @@ export const crear = (req, res) => {
   if (errores.length) throw new ErrorApp(400, errores.join(" "));
   res.status(201).json(servicio.crear(datos));
 };
+export const actualizar = (req, res) => {
+  const { errores, datos } = validarNuevaReserva(req.body);
+  if (errores.length) throw new ErrorApp(400, errores.join(" "));
+  res.json(servicio.actualizar(req.params.id, datos));
+};
 export const cancelar = (req, res) => {
   servicio.cancelar(req.params.id);
   res.status(204).end();

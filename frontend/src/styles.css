@@ -76,3 +76,21 @@ a.tab.active{background:var(--brand);color:#fff;border-color:var(--brand)}
 .kpis div{background:var(--bg);border-radius:12px;padding:12px;display:flex;flex-direction:column}
 .kpis b{font-size:1.5rem;color:var(--brand)}.kpis span{font-size:.85rem;color:var(--muted)}
 .small{padding:6px 12px;min-height:36px}
+/* ---- v3.1: CRUD del administrador ---- */
+.admin-tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.nuevo{padding:10px 16px;min-height:44px}
+.tabla-scroll{overflow-x:auto}
+.tabla{width:100%;border-collapse:collapse;font-size:.95rem}
+.tabla th{text-align:left;font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);padding:8px 10px;border-bottom:2px solid #eee}
+.tabla td{padding:10px;border-bottom:1px solid #f0ebe5;vertical-align:middle}
+.tabla tbody tr:hover{background:#faf8f5}
+.acciones{display:flex;gap:8px;flex-wrap:wrap}
+td.acciones{display:table-cell;white-space:nowrap}td.acciones button{margin-right:6px}
+.modal-form{max-width:460px;max-height:92vh;overflow-y:auto}
+.modal-acciones{display:flex;gap:10px;justify-content:flex-end;margin-top:4px}
+.modal-acciones .primary{flex:1}
+.mesa-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}
+.mesa-card{border:1px solid #eee;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px;background:#fff;transition:transform .15s,box-shadow .15s}
+.mesa-card:hover{transform:translateY(-2px);box-shadow:0 4px 12px #0001}
+.mesa-card h3{margin:0;font-size:1.05rem}.mesa-card p{margin:0}
+.mesa-icono{width:44px;height:44px;border-radius:50%;background:#e3f6f3;color:var(--ok);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.2rem}

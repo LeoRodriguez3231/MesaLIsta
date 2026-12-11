@@ -30,3 +30,16 @@ export async function adminReservasLoader({ request }) {
     throw e;
   }
 }
+
+export async function adminMesasLoader() {
+  requireAdmin();
+  try {
+    return { mesas: await listar() };
+  } catch (e) {
+    if (e.status === 401) {
+      clearSession();
+      throw redirect("/admin/login");
+    }
+    throw e;
+  }
+}
