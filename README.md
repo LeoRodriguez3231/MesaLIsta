@@ -4,7 +4,7 @@ Reservas de mesas para restaurantes. Evaluación final de Desarrollo de Interfac
 
 - **Integrantes:** Leo Rodriguez Quito, Dayana Bermeo Curo, Richard Cerna Huamani
 - **Figma:** https://www.figma.com/design/mGQ5nw218DWx9Xr1bOnkBm
-- **Repositorio:** <LINK GITHUB> · **App publicada:** <LINK VERCEL>
+- **Repositorio:** https://github.com/LeoRodriguez3231/mesalista · **App publicada:** https://mesa-l-ista.vercel.app
 
 ```
 frontend/   React 18 + Vite + React Router (loaders y actions)
