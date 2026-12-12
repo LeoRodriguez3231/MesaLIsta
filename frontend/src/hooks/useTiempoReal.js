@@ -1,6 +1,6 @@
 import { useEffect, useRef, useCallback } from "react";
 import { useRevalidator } from "react-router-dom";
-import { API_URL } from "../config";
+import { API_URL } from "../apiConfig";
 
 /** Escucha los eventos del servidor (SSE) y vuelve a ejecutar los loaders cuando cambian las reservas */
 export default function useTiempoReal() {
